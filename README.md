@@ -1,38 +1,50 @@
-[readme-perfil.zip](https://github.com/user-attachments/files/36896344/readme-perfil.zip)
-# Hi, I'm Ariadna ✦
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Hi, I'm Ariadna. Product designer who also builds: design systems, accessibility and AI">
+</p>
 
-**Product Designer who also builds.** I design products end to end, with a focus on design systems, accessibility and AI. Based in Fortaleza, Brazil.
+<p align="center">
+  <a href="https://ariadnacavalcante-site.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-FF97D0?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/ariadna-cavalcante"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-FFE156?style=for-the-badge"></a>
+  <a href="https://www.behance.net/ariadnacavalcantee"><img alt="Behance" src="https://img.shields.io/badge/Behance-FF97D0?style=for-the-badge"></a>
+  <a href="mailto:ariadnacavalcant3@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-FFE156?style=for-the-badge"></a>
+</p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF97D0?style=for-the-badge)](https://ariadnacavalcante-site.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-FBF5A7?style=for-the-badge)](https://www.linkedin.com/in/ariadna-cavalcante)
-[![Behance](https://img.shields.io/badge/Behance-FF97D0?style=for-the-badge)](https://www.behance.net/ariadnacavalcantee)
-[![Email](https://img.shields.io/badge/Email-FBF5A7?style=for-the-badge)](mailto:ariadnacavalcant3@gmail.com)
+<p align="center">
+  🌷 Based in Fortaleza, Brazil<br>
+  💼 Previously at <strong>TheMembers</strong>, <strong>LDI</strong> and <strong>Dell Lead</strong><br>
+  🎓 Bachelor's degree in Digital Design from UFC<br>
+  🌱 Studying UX for AI products and agents<br>
+  💌 Open to Product Design and Design Systems roles
+</p>
 
-## Code
+<h2 align="center">✦ Projects ✦</h2>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Delivery Ops Agents**](https://github.com/ariadnacavalcantee/delivery-ops-agents) | Delivery operations center where 5 AI agents spot delays, explain the causes and suggest an action plan | TypeScript, Next.js, shadcn/ui, Claude |
-| [**Trocado**](https://github.com/ariadnacavalcantee/trocado-app) | Web app for managing personal and business finances | JavaScript |
-| [**Retoma**](https://github.com/ariadnacavalcantee/retoma.app) | Helps aesthetic clinics follow up on quotes that never became appointments | JavaScript |
+<p align="center">
+  <a href="https://github.com/ariadnacavalcantee/delivery-ops-agents"><img src="./assets/delivery-ops-agents.svg" width="49%" alt="Delivery Ops Agents: 5 AI agents that spot delivery delays and suggest an action plan"></a>
+  <a href="https://ariadnacavalcante-site.vercel.app/ari-design-system.html"><img src="./assets/ari-design-system.svg" width="49%" alt="Ari Design System: tokens, components, icons and the plugins that build them"></a>
+  <a href="https://ariadnacavalcante-site.vercel.app/token-verify.html"><img src="./assets/token-verify.svg" width="49%" alt="Token Verify: Figma plugin that finds off-token colors and low contrast and fixes them in one click"></a>
+  <a href="https://github.com/ariadnacavalcantee/trocado-app"><img src="./assets/trocado.svg" width="49%" alt="Trocado: web app for personal and business finances"></a>
+  <a href="https://github.com/ariadnacavalcantee/retoma.app"><img src="./assets/retoma.svg" width="49%" alt="Retoma: helps aesthetic clinics follow up on open quotes"></a>
+  <a href="https://www.behance.net/gallery/225722873/DD-Galeria-de-projetos-de-Design-Digital"><img src="./assets/ddmais.svg" width="49%" alt="DD+: gallery where Digital Design students share their course projects"></a>
+</p>
 
-## Design
+<h2 align="center">✦ Toolbox ✦</h2>
 
-- [**Ari Design System**](https://ariadnacavalcante-site.vercel.app/ari-design-system.html): tokens, components, icons and the Figma plugins that build and document them
-- [**Token Verify**](https://ariadnacavalcante-site.vercel.app/token-verify.html): Figma plugin that finds off-token colors and low-contrast text, then fixes them in one click
-- [**DD+**](https://www.behance.net/gallery/225722873/DD-Galeria-de-projetos-de-Design-Digital): gallery where Digital Design students share their course projects
-
-## Background
-
-I've worked on design systems, checkout and accessible interfaces at **TheMembers**, **LDI** and **Dell Lead**. I hold a bachelor's degree in Digital Design from UFC.
-
-**Design:** Figma, Figma Variables, design tokens, WCAG, prototyping, usability testing  
-**Code and AI:** React, HTML, CSS, Python, SQL, Claude
-
-## Now
-
-- Studying UX for AI products and agents
-- Open to Product Design and Design Systems roles
+<p align="center">
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-FFF7CC?style=flat-square">
+  <img alt="Figma Variables" src="https://img.shields.io/badge/Figma%20Variables-FFE1F1?style=flat-square">
+  <img alt="Design tokens" src="https://img.shields.io/badge/Design%20tokens-FFF7CC?style=flat-square">
+  <img alt="WCAG" src="https://img.shields.io/badge/WCAG-FFE1F1?style=flat-square">
+  <img alt="Prototyping" src="https://img.shields.io/badge/Prototyping-FFF7CC?style=flat-square">
+  <img alt="Usability testing" src="https://img.shields.io/badge/Usability%20testing-FFE1F1?style=flat-square">
+  <br>
+  <img alt="React" src="https://img.shields.io/badge/React-FFF7CC?style=flat-square">
+  <img alt="HTML" src="https://img.shields.io/badge/HTML-FFE1F1?style=flat-square">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-FFF7CC?style=flat-square">
+  <img alt="Python" src="https://img.shields.io/badge/Python-FFE1F1?style=flat-square">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-FFF7CC?style=flat-square">
+  <img alt="Claude" src="https://img.shields.io/badge/Claude-FFE1F1?style=flat-square">
+</p>
 
 <details>
 <summary><strong>🇧🇷 Em português</strong></summary>
@@ -46,3 +58,9 @@ Já passei por TheMembers, LDI e Dell Lead, e sou formada em Design Digital pela
 Vamos conversar? [ariadnacavalcant3@gmail.com](mailto:ariadnacavalcant3@gmail.com)
 
 </details>
+
+<br>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by">
+</p>
