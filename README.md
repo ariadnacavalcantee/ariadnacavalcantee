@@ -1,3 +1,4 @@
+[readme-perfil.zip](https://github.com/user-attachments/files/36896344/readme-perfil.zip)
 # Hi, I'm Ariadna ✦
 
 **Product Designer who also builds.** I design products end to end, with a focus on design systems, accessibility and AI. Based in Fortaleza, Brazil.
